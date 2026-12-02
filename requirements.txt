@@ -1,0 +1,14 @@
+# Validated runtime: Python 3.12, PyTorch 2.3.0 and CUDA 12.1 (cu121).
+--extra-index-url https://download.pytorch.org/whl/cu121
+torch==2.3.0+cu121
+torchvision==0.18.0+cu121
+numpy==1.26.4
+Pillow==12.3.0
+PyYAML==6.0.1
+scipy>=1.11,<2
+pycocotools==2.0.11
+faster-coco-eval==1.8.0
+safetensors==0.5.2
+tensorboard>=2.15,<3
+calflops==0.3.2
+transformers==4.56.2
