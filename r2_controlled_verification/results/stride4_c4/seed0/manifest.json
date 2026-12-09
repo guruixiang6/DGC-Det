@@ -1,0 +1,27 @@
+{
+  "arm": "stride4_c4",
+  "reused_tensors": 783,
+  "fresh_tensors": [
+    "encoder.input_proj.0.conv.weight",
+    "encoder.decoder_feedback_s4.cv1.conv.weight",
+    "encoder.decoder_feedback_s4.cv1.norm.weight",
+    "encoder.decoder_feedback_s4.cv1.norm.bias",
+    "encoder.decoder_feedback_s4.cv1.norm.running_mean",
+    "encoder.decoder_feedback_s4.cv1.norm.running_var",
+    "encoder.decoder_feedback_s4.cv1.norm.num_batches_tracked",
+    "encoder.decoder_feedback_s4.cv2.conv.weight",
+    "encoder.decoder_feedback_s4.cv2.norm.weight",
+    "encoder.decoder_feedback_s4.cv2.norm.bias",
+    "encoder.decoder_feedback_s4.cv2.norm.running_mean",
+    "encoder.decoder_feedback_s4.cv2.norm.running_var",
+    "encoder.decoder_feedback_s4.cv2.norm.num_batches_tracked"
+  ],
+  "training_parameters": 3796442,
+  "config_sha256": "e746b0ad62e3ac205c5618c3e73101982357e597439edc952acec488a6a10444",
+  "initial_sha256": "c033d80fe4aa2f30a99d6656f710888088cd4350b6fd73e88856b6e13c69af82",
+  "split_sha256": {
+    "train": "9020990579b4e43140fa4308aa2589a4bbe66e74e5bb38b5ecac31b141b1d0d8",
+    "valid": "058c401b2f8b948c19ee171150f8250947f00851b64df8e476c55cd92ff1d6d8",
+    "test": "af303b0cb921c6d8376e3a0f4d96b49f973f9f959f55359c8666959e7b186cf9"
+  }
+}

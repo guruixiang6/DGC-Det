@@ -1,0 +1,15 @@
+{
+  "job_id": "stride16_only_s2",
+  "arm": "stride16_only",
+  "seed": 2,
+  "reused_tensors": 772,
+  "fresh_tensors": [],
+  "training_parameters": 3784921,
+  "config_sha256": "09f2560dd3919468b2ed0def91dd7a510a56f6d5d33c95aa819dce226896d4d7",
+  "initial_sha256": "c2b19de6d5995cfb2724e37cb2e710253ccf303efbd9bc8325885323d1ad5b5d",
+  "split_sha256": {
+    "train": "9020990579b4e43140fa4308aa2589a4bbe66e74e5bb38b5ecac31b141b1d0d8",
+    "valid": "058c401b2f8b948c19ee171150f8250947f00851b64df8e476c55cd92ff1d6d8",
+    "test": "af303b0cb921c6d8376e3a0f4d96b49f973f9f959f55359c8666959e7b186cf9"
+  }
+}

@@ -1,0 +1,72 @@
+{
+  "job_id": "softmax_weighted_s2",
+  "arm": "softmax_weighted",
+  "seed": 2,
+  "selected_epoch": 81,
+  "valid": [
+    0.5674483191195745,
+    0.9130551646724766,
+    0.6150484916541205,
+    0.31117217882070886,
+    0.6087388456410749,
+    0.6776374558562861,
+    0.3095347567590593,
+    0.6279307981913325,
+    0.6572865864197391,
+    0.4203083675232676,
+    0.6876104023873902,
+    0.7657576756119159
+  ],
+  "test": {
+    "AP": 0.5301007091932427,
+    "AP50": 0.9022263249307145,
+    "AP75": 0.5553076241856245,
+    "APs": 0.2957954271183892,
+    "APm": 0.5340938608571325,
+    "APl": 0.6764638440914127,
+    "P": 0.898086565518995,
+    "R": 0.8602794306320597
+  },
+  "pr_detail": {
+    "P": 0.898086565518995,
+    "R": 0.8602794306320597,
+    "confidence_at_reporting_point": 0.5065065065065065,
+    "IoU": 0.5,
+    "averaging": "class macro",
+    "operating_point": "maximum smoothed mean per-class F1 on 1000-point confidence curve",
+    "matching": "COCO class-aware score-greedy,one-to-one,maxDets100 per category",
+    "deployment_threshold_selected": false,
+    "per_class": {
+      "person": {
+        "P": 0.9024279679608669,
+        "R": 0.86
+      },
+      "vest": {
+        "P": 0.8615307776666484,
+        "R": 0.8601644563427255
+      },
+      "blue_helmet": {
+        "P": 0.87302438601832,
+        "R": 0.7814456463117232
+      },
+      "red_helmet": {
+        "P": 0.8714636348340854,
+        "R": 0.92
+      },
+      "white_helmet": {
+        "P": 0.928650616534787,
+        "R": 0.8693181818181818
+      },
+      "yellow_helmet": {
+        "P": 0.9514220100992626,
+        "R": 0.8707482993197279
+      }
+    }
+  },
+  "training_parameters": 3802970,
+  "checkpoint_sha256": "bd8abb717f7667c1ff7106332816e18da16d3716b918302a6f01a304a9da3699",
+  "annotation_sha256": "af303b0cb921c6d8376e3a0f4d96b49f973f9f959f55359c8666959e7b186cf9",
+  "first_train_batch_matches": 100,
+  "predictions": 39900,
+  "diagnostics": {}
+}

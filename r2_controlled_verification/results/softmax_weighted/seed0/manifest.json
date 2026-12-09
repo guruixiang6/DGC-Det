@@ -1,0 +1,13 @@
+{
+  "arm": "softmax_weighted",
+  "reused_tensors": 784,
+  "fresh_tensors": [],
+  "training_parameters": 3802970,
+  "config_sha256": "ee8b80410a863987ccd1b9e688660094665e7b6045f3cd18a0f75d61169409fa",
+  "initial_sha256": "43db55d9dbdf883b606df5b1c1254d72ca0b02d047358c30f4b4f583300fc3eb",
+  "split_sha256": {
+    "train": "9020990579b4e43140fa4308aa2589a4bbe66e74e5bb38b5ecac31b141b1d0d8",
+    "valid": "058c401b2f8b948c19ee171150f8250947f00851b64df8e476c55cd92ff1d6d8",
+    "test": "af303b0cb921c6d8376e3a0f4d96b49f973f9f959f55359c8666959e7b186cf9"
+  }
+}

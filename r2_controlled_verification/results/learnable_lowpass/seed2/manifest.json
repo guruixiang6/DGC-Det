@@ -1,0 +1,18 @@
+{
+  "job_id": "learnable_lowpass_s2",
+  "arm": "learnable_lowpass",
+  "seed": 2,
+  "reused_tensors": 784,
+  "fresh_tensors": [
+    "encoder.decoder_feedback_lowpass_convs.0.weight",
+    "encoder.decoder_feedback_lowpass_convs.1.weight"
+  ],
+  "training_parameters": 3805274,
+  "config_sha256": "e449734693503f47469c89ede939fe2a75d8b995543dd653574f1dc038ff90ea",
+  "initial_sha256": "bb0f32a791e40968385001a27162951baaa28930188f05b7f369bb15a0003571",
+  "split_sha256": {
+    "train": "9020990579b4e43140fa4308aa2589a4bbe66e74e5bb38b5ecac31b141b1d0d8",
+    "valid": "058c401b2f8b948c19ee171150f8250947f00851b64df8e476c55cd92ff1d6d8",
+    "test": "af303b0cb921c6d8376e3a0f4d96b49f973f9f959f55359c8666959e7b186cf9"
+  }
+}

@@ -1,0 +1,90 @@
+{
+  "selected_epoch": 83,
+  "valid": [
+    0.5660291388753472,
+    0.9129508292431977,
+    0.6116629003637294,
+    0.32532468863363173,
+    0.6050479819992756,
+    0.6673134554677599,
+    0.3093784450151419,
+    0.6278564118122306,
+    0.6627855264317702,
+    0.43480403030558,
+    0.6893752849305163,
+    0.7743690013036305
+  ],
+  "test": {
+    "AP": 0.5347322342013846,
+    "AP50": 0.9010350295413262,
+    "AP75": 0.5654679624876661,
+    "APs": 0.2983728141290057,
+    "APm": 0.5419040901177079,
+    "APl": 0.6733853098526674,
+    "P": 0.9006783175469816,
+    "R": 0.844786470143613
+  },
+  "pr_detail": {
+    "P": 0.9006783175469816,
+    "R": 0.844786470143613,
+    "confidence_at_reporting_point": 0.5095095095095095,
+    "IoU": 0.5,
+    "averaging": "class macro",
+    "operating_point": "maximum smoothed mean per-class F1 on 1000-point confidence curve",
+    "matching": "COCO class-aware score-greedy,one-to-one,maxDets100 per category",
+    "deployment_threshold_selected": false,
+    "per_class": {
+      "person": {
+        "P": 0.9241616507877497,
+        "R": 0.8422222222222222
+      },
+      "vest": {
+        "P": 0.8886985278044581,
+        "R": 0.8571428571428571
+      },
+      "blue_helmet": {
+        "P": 0.9062426199857513,
+        "R": 0.75
+      },
+      "red_helmet": {
+        "P": 0.8441345395504642,
+        "R": 0.86
+      },
+      "white_helmet": {
+        "P": 0.9042831342468188,
+        "R": 0.875
+      },
+      "yellow_helmet": {
+        "P": 0.9365494329066467,
+        "R": 0.8843537414965986
+      }
+    }
+  },
+  "training_parameters": 3805274,
+  "checkpoint_sha256": "dd21d4b484673d7b89f984c97d8973bb8e4240088c3432e845c7617e3757b7f3",
+  "annotation_sha256": "af303b0cb921c6d8376e3a0f4d96b49f973f9f959f55359c8666959e7b186cf9",
+  "first_train_batch_matches": 100,
+  "predictions": 39900,
+  "diagnostics": {
+    "stage_0": {
+      "weight_min": -0.04534905403852463,
+      "weight_max": 0.4262205958366394,
+      "frac_channels_with_negative_weights": 0.234375,
+      "mean_dc_gain": 0.9564387202262878,
+      "mean_abs_nyquist_pi_pi": 0.057201260744704996,
+      "max_abs_nyquist_pi_pi": 0.17508449405431747,
+      "mean_rel_nyquist_pi_pi": 0.07063539182774527,
+      "mean_rel_nyquist_pi_0": 0.13882793107062696
+    },
+    "stage_1": {
+      "weight_min": -0.05104496702551842,
+      "weight_max": 0.3247191607952118,
+      "frac_channels_with_negative_weights": 0.1015625,
+      "mean_dc_gain": 0.9947606325149536,
+      "mean_abs_nyquist_pi_pi": 0.04817922814436315,
+      "max_abs_nyquist_pi_pi": 0.2431463822722435,
+      "mean_rel_nyquist_pi_pi": 0.05252369886999937,
+      "mean_rel_nyquist_pi_0": 0.09242890028556211
+    }
+  }
+}

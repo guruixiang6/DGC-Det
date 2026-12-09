@@ -1,0 +1,22 @@
+{
+  "name": "dgc_det_stride8",
+  "params_deploy": 3790002,
+  "params_m": 3.79,
+  "size_mb": 14.7123,
+  "flops": 9088569600,
+  "gflops": 9.0886,
+  "flops_by_operator": {
+    "aten.convolution": 8026182400,
+    "aten.mm": 39321600,
+    "aten.bmm": 224307200,
+    "aten.addmm": 784243200,
+    "aten.grid_sampler_2d": 14515200
+  },
+  "mean_ms": 31.6514,
+  "median_ms": 27.7703,
+  "p95_ms": 51.5729,
+  "fps": 31.594,
+  "gpu": "NVIDIA GeForce RTX 4080 SUPER",
+  "torch_version": "2.3.0+cu121",
+  "cuda": "12.1"
+}

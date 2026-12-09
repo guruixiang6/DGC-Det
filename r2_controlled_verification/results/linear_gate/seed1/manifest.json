@@ -1,0 +1,15 @@
+{
+  "job_id": "linear_gate_s1",
+  "arm": "linear_gate",
+  "seed": 1,
+  "reused_tensors": 784,
+  "fresh_tensors": [],
+  "training_parameters": 3802970,
+  "config_sha256": "4a122d6ac2d7a8952e87e3505585753e66d873e7a3c9f806831eb45122b69cf4",
+  "initial_sha256": "82994de98afddc91039f73cde0482a8b1072544057264d0ddd0d708bb763535f",
+  "split_sha256": {
+    "train": "9020990579b4e43140fa4308aa2589a4bbe66e74e5bb38b5ecac31b141b1d0d8",
+    "valid": "058c401b2f8b948c19ee171150f8250947f00851b64df8e476c55cd92ff1d6d8",
+    "test": "af303b0cb921c6d8376e3a0f4d96b49f973f9f959f55359c8666959e7b186cf9"
+  }
+}

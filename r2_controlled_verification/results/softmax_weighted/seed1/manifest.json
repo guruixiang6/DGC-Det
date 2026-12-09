@@ -1,0 +1,15 @@
+{
+  "job_id": "softmax_weighted_s1",
+  "arm": "softmax_weighted",
+  "seed": 1,
+  "reused_tensors": 784,
+  "fresh_tensors": [],
+  "training_parameters": 3802970,
+  "config_sha256": "4fa30d019749abcabb73ec14093b2c8c588de158526c296622a5a127449da4b7",
+  "initial_sha256": "82994de98afddc91039f73cde0482a8b1072544057264d0ddd0d708bb763535f",
+  "split_sha256": {
+    "train": "9020990579b4e43140fa4308aa2589a4bbe66e74e5bb38b5ecac31b141b1d0d8",
+    "valid": "058c401b2f8b948c19ee171150f8250947f00851b64df8e476c55cd92ff1d6d8",
+    "test": "af303b0cb921c6d8376e3a0f4d96b49f973f9f959f55359c8666959e7b186cf9"
+  }
+}

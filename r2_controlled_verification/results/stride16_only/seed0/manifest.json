@@ -1,0 +1,74 @@
+{
+  "dataset": "chv",
+  "coco_sha256": "0de14388a703d86c95200589b32a4497b0b00dceb1d2d381c6a14fbd958856cb",
+  "split_sha256": {
+    "train": "9020990579b4e43140fa4308aa2589a4bbe66e74e5bb38b5ecac31b141b1d0d8",
+    "valid": "058c401b2f8b948c19ee171150f8250947f00851b64df8e476c55cd92ff1d6d8",
+    "test": "af303b0cb921c6d8376e3a0f4d96b49f973f9f959f55359c8666959e7b186cf9"
+  },
+  "source_sha256": {
+    "local_correlation_fusion.py": "96af6a899e4c2f0ee8b4ea3292d97a726e0fa005a995e6eacfff8a525e1508ac",
+    "pooled_correlation_fusion.py": "f69ccb368efec03c626540477c427657c99acc89123d691be8719d9644dd2814",
+    "hybrid_encoder.py": "5b10541e32a265c88ec7c392c3ac7d61e306d6183333c9a7878d5177b52bad96",
+    "mpdiou_image_norm_criterion.py": "eb79893c14f3cc60802aeff643e59d81fce7950582c9d2119ce5873ff8de2d46",
+    "dataloader.py": "162c250843af459c5ae8da012ba2b20d7c6cd10f6dba9af63b70341cc46cd7df",
+    "dist_utils.py": "683f0f5898d1ecc6c54974a8082cea2a74c0f18b2ff2df96539bfc5814a49b48",
+    "paired_runtime.py": "eb4aaa902553cc162368825e57dd439206f6df4b18dc75db461cd601b1cad4ea"
+  },
+  "arms": {
+    "fine_decoder": {
+      "config_sha256": "254d868e40a0c686eb2d101cb5a34be3125f462f69e934073d9c766ec11d0b26",
+      "init_sha256": "8d812372905b847ce64b9ce385695dab40a6f1756420570530509bd158c18040",
+      "baseline_tensors": 639,
+      "old_full_tensors_or_slices": 111,
+      "zero_gate_tensors": [
+        "decoder.decoder.layers.0.cross_attn.fine_gate.bias",
+        "decoder.decoder.layers.0.cross_attn.fine_gate.weight",
+        "decoder.decoder.layers.1.cross_attn.fine_gate.bias",
+        "decoder.decoder.layers.1.cross_attn.fine_gate.weight",
+        "decoder.decoder.layers.2.cross_attn.fine_gate.bias",
+        "decoder.decoder.layers.2.cross_attn.fine_gate.weight"
+      ],
+      "exact_zero_gate_outputs": true,
+      "proposals_from_strides": [
+        16,
+        32
+      ],
+      "attention_strides": [
+        16,
+        32,
+        8
+      ],
+      "shared_tensors": 759,
+      "antialias_feedback_init_sha256": "f36cb4dc6b0aad63c9bf4a6a4f4a55494197e8da67ce9dd869faa7d40f62ad90",
+      "feedback_strides": [
+        16
+      ],
+      "lowpass": "binomial_3x3_reflect",
+      "new_feedback_tensors": [
+        "encoder.decoder_feedback.0.cv1.conv.weight",
+        "encoder.decoder_feedback.0.cv1.norm.bias",
+        "encoder.decoder_feedback.0.cv1.norm.num_batches_tracked",
+        "encoder.decoder_feedback.0.cv1.norm.running_mean",
+        "encoder.decoder_feedback.0.cv1.norm.running_var",
+        "encoder.decoder_feedback.0.cv1.norm.weight",
+        "encoder.decoder_feedback.0.cv2.conv.weight",
+        "encoder.decoder_feedback.0.cv2.norm.bias",
+        "encoder.decoder_feedback.0.cv2.norm.num_batches_tracked",
+        "encoder.decoder_feedback.0.cv2.norm.running_mean",
+        "encoder.decoder_feedback.0.cv2.norm.running_var",
+        "encoder.decoder_feedback.0.cv2.norm.weight",
+        "encoder.decoder_feedback_gain"
+      ]
+    }
+  },
+  "experiment_sources": {
+    "coarse_queries_fine_decoder.py": "c2d03ed7cab5160a7813df3321c6842a2e3b7029622c8911723ef36a5c4063ac",
+    "prepare_feedback.py": "6588f8a9646d584afa3d600a1e338091b7b64f03278d2fdc5a0c33a6b0f0748f",
+    "run_fine_decoder.py": "17156ef7830f19e8f5375e76c8b3ece09d6df94c2a65be64edc42ec3b9ab50bd",
+    "diagnose.py": "a278077099f7a21e726207dd2d57459052a4811f02bb09ff714ccf40eeb3ffd8",
+    "local_correlation_fusion.py": "96af6a899e4c2f0ee8b4ea3292d97a726e0fa005a995e6eacfff8a525e1508ac",
+    "pooled_correlation_fusion.py": "f69ccb368efec03c626540477c427657c99acc89123d691be8719d9644dd2814"
+  },
+  "reference_metrics_sha256": "83465c06398ecbb34a0d844a203c637b69bc53002e279d5cae81edef386e5103"
+}

@@ -1,0 +1,83 @@
+{
+  "job_id": "post_lowpass_s2",
+  "arm": "post_lowpass",
+  "seed": 2,
+  "selected_epoch": 71,
+  "valid": [
+    0.5658785961935565,
+    0.9036570829776905,
+    0.6293818199165688,
+    0.2957268949362931,
+    0.6112202947432882,
+    0.6698013694438077,
+    0.30973633813960555,
+    0.6247422518046545,
+    0.6536065906833767,
+    0.4108425865283612,
+    0.6948492095306965,
+    0.7620686568698937
+  ],
+  "test": {
+    "AP": 0.5329594789165257,
+    "AP50": 0.902010342779414,
+    "AP75": 0.5804336681039921,
+    "APs": 0.31555288147469396,
+    "APm": 0.5366596560901645,
+    "APl": 0.6723769543283173,
+    "P": 0.879443794099586,
+    "R": 0.8869693742181747
+  },
+  "pr_detail": {
+    "P": 0.879443794099586,
+    "R": 0.8869693742181747,
+    "confidence_at_reporting_point": 0.41541541541541543,
+    "IoU": 0.5,
+    "averaging": "class macro",
+    "operating_point": "maximum smoothed mean per-class F1 on 1000-point confidence curve",
+    "matching": "COCO class-aware score-greedy,one-to-one,maxDets100 per category",
+    "deployment_threshold_selected": false,
+    "per_class": {
+      "person": {
+        "P": 0.8669057075623077,
+        "R": 0.8777777777777778
+      },
+      "vest": {
+        "P": 0.8549437805291566,
+        "R": 0.8940092165898618
+      },
+      "blue_helmet": {
+        "P": 0.879205891436516,
+        "R": 0.8409090909090909
+      },
+      "red_helmet": {
+        "P": 0.8382526857194891,
+        "R": 0.9329294933689473
+      },
+      "white_helmet": {
+        "P": 0.8875435381991423,
+        "R": 0.875
+      },
+      "yellow_helmet": {
+        "P": 0.9498111611509048,
+        "R": 0.9011906666633701
+      }
+    }
+  },
+  "training_parameters": 3802970,
+  "checkpoint_sha256": "ce5ff70b1ed811a23e65e5ee40f434f1538ee85878d63b1c7bca8125977c9dc6",
+  "annotation_sha256": "af303b0cb921c6d8376e3a0f4d96b49f973f9f959f55359c8666959e7b186cf9",
+  "first_train_batch_matches": 100,
+  "predictions": 39900,
+  "diagnostics": {
+    "feedback_feature_quality": {
+      "d16_shift_l2": 0.525627,
+      "d16_shift_cos": 0.842237,
+      "d32_shift_l2": 0.253406,
+      "d32_shift_cos": 0.965051,
+      "d16_hf_ratio": 0.090973,
+      "d32_hf_ratio": 0.07226,
+      "d16_small_snr": 1.198774,
+      "d32_small_snr": 0.970561
+    }
+  }
+}

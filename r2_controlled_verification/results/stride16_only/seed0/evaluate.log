@@ -1,0 +1,10 @@
+DYNAMIC_SCREEN_RUNTIME:workers FD limit raised;paired data streams;profiling RNG isolated;FP32,TF32off;grid_sample backward may be nondeterministic
+        ### Backbone.act: relu ###
+        ### Backbone.act: relu ###
+     --- Use Gateway@True ---
+     --- Use Share Bbox Head@False ---
+     --- Use Share Score Head@False ---
+     --- Wide Layer@1 ---
+building val_dataloader with batch_size=32...
+     ### Transform @Resize ###
+     ### Transform @ConvertPILImage ###

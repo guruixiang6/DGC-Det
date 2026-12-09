@@ -140,3 +140,9 @@ We thank the authors of [DEIMv2](https://github.com/Intellindust-AI-Lab/DEIMv2),
   year = {2026}
 }
 ```
+
+## Round-2 Controlled Verification / 二审单因子受控验证
+
+See the [round-2 verification archive](r2_controlled_verification/) for six CHV controls across three seeds, their configurations and logs, and the frequency response, query gating, Top-300 candidates, feedback feature quality and deployment diagnostics.
+
+[二审受控验证归档](r2_controlled_verification/)提供六组 CHV 三种子对照的配置与日志，并附低通核频响、查询门控、Top-300 候选、回传特征质量和部署开销的核查材料。

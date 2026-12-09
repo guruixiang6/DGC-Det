@@ -1,0 +1,79 @@
+{
+  "selected_epoch": 56,
+  "valid": [
+    0.5687507189307344,
+    0.9217665770838868,
+    0.6125208590607134,
+    0.33188492963163174,
+    0.6083908092832823,
+    0.6612721092655192,
+    0.31133506427811164,
+    0.6330610658567122,
+    0.6625228671232157,
+    0.43233532247088424,
+    0.6943851657968099,
+    0.7695104014229457
+  ],
+  "test": {
+    "AP": 0.5327119643637301,
+    "AP50": 0.9032110884514167,
+    "AP75": 0.5770356562041078,
+    "APs": 0.3105999864099671,
+    "APm": 0.5404886107093413,
+    "APl": 0.6727611722494536,
+    "P": 0.884815015508447,
+    "R": 0.8669519923205843
+  },
+  "pr_detail": {
+    "P": 0.884815015508447,
+    "R": 0.8669519923205843,
+    "confidence_at_reporting_point": 0.4794794794794795,
+    "IoU": 0.5,
+    "averaging": "class macro",
+    "operating_point": "maximum smoothed mean per-class F1 on 1000-point confidence curve",
+    "matching": "COCO class-aware score-greedy,one-to-one,maxDets100 per category",
+    "deployment_threshold_selected": false,
+    "per_class": {
+      "person": {
+        "P": 0.8705922292612037,
+        "R": 0.8555555555555555
+      },
+      "vest": {
+        "P": 0.8544079807171825,
+        "R": 0.8571428571428571
+      },
+      "blue_helmet": {
+        "P": 0.885561755169856,
+        "R": 0.75
+      },
+      "red_helmet": {
+        "P": 0.8532378957177977,
+        "R": 0.9302913757046486
+      },
+      "white_helmet": {
+        "P": 0.9081083761304334,
+        "R": 0.8984020075183577
+      },
+      "yellow_helmet": {
+        "P": 0.9369818560542086,
+        "R": 0.9103201580020863
+      }
+    }
+  },
+  "training_parameters": 3796442,
+  "checkpoint_sha256": "f0d1d387496d9b599084baa6f105b5802741d922b7d9afdf6243ca624bab7162",
+  "annotation_sha256": "af303b0cb921c6d8376e3a0f4d96b49f973f9f959f55359c8666959e7b186cf9",
+  "first_train_batch_matches": 100,
+  "predictions": 39900,
+  "diagnostics": {
+    "deployment_profile": {
+      "deploy_params": 3783218,
+      "conv_linear_gflops": 13.3923136,
+      "mean_ms": 41.84028019921647,
+      "median_ms": 35.120975226163864,
+      "p95_ms": 61.229829676449306,
+      "fps_from_mean": 23.900413554561393,
+      "gpu": "NVIDIA GeForce RTX 4080 SUPER"
+    }
+  }
+}
